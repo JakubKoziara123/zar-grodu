@@ -1,8 +1,14 @@
 # Żar Grodu
 
-**[Pobierz Żar Grodu 0.12.3 na Androida](https://raw.githubusercontent.com/JakubKoziara123/zar-grodu/main/0.12.3/Zar-Grodu-0.12.3.apk)**
+**[Pobierz Żar Grodu 0.12.4 na Androida](https://raw.githubusercontent.com/JakubKoziara123/zar-grodu/main/0.12.4/Zar-Grodu-0.12.4.apk)**
 
 Polska strategia 3D o budowie i obronie osady. Android 8 lub nowszy z obsługą OpenGL ES 3 i WebGL. Rozgrywka działa offline. Zainstaluj APK na poprzedniej wersji, by zachować zapis.
+
+## Wersja 0.12.4
+
+- Postaw bramę na drodze i przeciągnij palcem od słupa. Zobaczysz linię palisady oraz koszt drewna. Puść palec, by rozpocząć budowę.
+- Wybierz Buduj → Palisada, by przeciągnąć ogrodzenie między przeszkodami. Możesz też przedłużyć istniejącą palisadę. Pale mają teraz drewniane ostrza i wiązania.
+- W misji „Ognie na wzgórzach” dotknij odkrytych ruin Wieży kowala za kuźnią i wybierz odbudowę. Następnie wybierz Północne wzgórze lub Polanę smolarzy.
 
 ## Wersja 0.12.3
 
@@ -26,6 +32,6 @@ Polska strategia 3D o budowie i obronie osady. Android 8 lub nowszy z obsługą 
 - W misji 14 przyprowadzasz kapelę do karczmy. W misji 15 możesz zmienić przewodnika krowy i otworzyć bańkę z listem po ukończeniu dostaw.
 - Dodano palisadę, bramę, wyznaczanie pastwisk, karczowanie i rozkazy utrzymania pozycji oraz patrolowania.
 
-Pakiet **pl.zargrodu.rts** · versionCode 18
+Pakiet **pl.zargrodu.rts** · versionCode 19
 
-SHA-256 APK **5572f29b8d363ec3488f195dd00780123d8365c61b3f06117526d3661e3aa620**
+SHA-256 APK **af15c4c4416ff31e2e76101625417bccedb4754faed6dda26f6e6a83359484a9**
