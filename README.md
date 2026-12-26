@@ -1,8 +1,13 @@
 # Żar Grodu
 
-**[Pobierz Żar Grodu 0.12.4 na Androida](https://raw.githubusercontent.com/JakubKoziara123/zar-grodu/main/0.12.4/Zar-Grodu-0.12.4.apk)**
+**[Pobierz Żar Grodu 0.12.5 na Androida](https://raw.githubusercontent.com/JakubKoziara123/zar-grodu/main/0.12.5/Zar-Grodu-0.12.5.apk)**
 
 Polska strategia 3D o budowie i obronie osady. Android 8 lub nowszy z obsługą OpenGL ES 3 i WebGL. Rozgrywka działa offline. Zainstaluj APK na poprzedniej wersji, by zachować zapis.
+
+## Wersja 0.12.5
+
+- Listę mieszkańców można przewijać palcem. Przyciski w oknach budynków pozostają widoczne pod listą.
+- Przycisk naprawy pokazuje koszt 35 mleka. Opis chaty podaje właściwą pojemność 5 mieszkańców.
 
 ## Wersja 0.12.4
 
@@ -32,6 +37,6 @@ Polska strategia 3D o budowie i obronie osady. Android 8 lub nowszy z obsługą 
 - W misji 14 przyprowadzasz kapelę do karczmy. W misji 15 możesz zmienić przewodnika krowy i otworzyć bańkę z listem po ukończeniu dostaw.
 - Dodano palisadę, bramę, wyznaczanie pastwisk, karczowanie i rozkazy utrzymania pozycji oraz patrolowania.
 
-Pakiet **pl.zargrodu.rts** · versionCode 19
+Pakiet **pl.zargrodu.rts** · versionCode 20
 
-SHA-256 APK **af15c4c4416ff31e2e76101625417bccedb4754faed6dda26f6e6a83359484a9**
+SHA-256 APK **76ea4da50fcfa35980f8e274b44eefd2f42f72e45d62f0a01ed2d621c1a84f50**
